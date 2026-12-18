@@ -39,6 +39,9 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;}
 .ph1 em{font-style:italic;color:var(--gold);}
 .pdiv{width:56px;height:1px;background:var(--gold);margin:20px auto 22px;opacity:.7;}
 .psub{font-size:clamp(15px,1.5vw,18px);color:var(--ink2);max-width:560px;margin:0 auto;line-height:1.65;}
+.psub-value{font-size:14px;color:var(--ink2);max-width:560px;margin:14px auto 0;line-height:1.6;}
+.psub-value a{color:var(--gold);border-bottom:1px solid rgba(201,168,76,.4);transition:border-color .2s;}
+.psub-value a:hover{border-color:var(--gold);}
 
 /* SECTIONS */
 .sec{padding:clamp(40px,6vw,80px) var(--g);max-width:var(--mx);margin:0 auto;}

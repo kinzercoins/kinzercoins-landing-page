@@ -262,6 +262,16 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;}
   font-size:14px;color:var(--ink3);line-height:1.6;margin-bottom:20px;
   max-width:360px;
 }
+.path-value{
+  font-size:13px;color:var(--ink2);line-height:1.5;
+  margin-top:-6px;margin-bottom:18px;max-width:360px;
+}
+.path-value a{color:var(--gold);border-bottom:1px solid rgba(201,168,76,.4);transition:border-color .2s;}
+.path-value a:hover{border-color:var(--gold);}
+.path-curious{position:relative;}
+.path-curious .path-img,.path-curious .path-body{pointer-events:none;}
+.path-curious .path-link{position:absolute;inset:0;z-index:1;pointer-events:auto;}
+.path-curious .path-body a,.path-curious .path-body .path-btn{position:relative;z-index:2;pointer-events:auto;}
 .path-btn{
   display:inline-flex;align-items:center;gap:8px;
   border:1px solid var(--line);color:var(--ink);
@@ -441,8 +451,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   </a>
   <nav class="nav" aria-label="Main navigation">
     <a href="/categories">Explore</a>
-    <a href="/history-through-coins">Learn</a>
+    <a href="/start-here">Learn</a>
     <a href="/collector">Collect</a>
+    <a href="https://guide.kinzercoins.com">Value Guide</a>
   </nav>
   <a href="https://kinzercoins.com" target="_blank" rel="noopener" class="cta-visit"><span class="cta-full">Visit Kinzer Coins</span><span class="cta-short">Visit Shop</span></a>
 </header>
@@ -464,15 +475,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 
 <section class="paths" aria-label="Choose your path">
 
-  <a href="/start-here" class="path">
+  <div class="path path-curious">
+    <a href="/start-here" class="path-link" aria-label="I'm curious about ancient coins"></a>
     <div class="path-img"><img src="/assets/coins/curious.png" alt="Ancient Roman bronze — Crispus, son of Constantine" loading="eager" decoding="async"/></div>
     <div class="path-body">
       <div class="path-badge">New here? Start here</div>
       <div class="path-title">I'm curious about ancient coins</div>
       <p class="path-desc">Start with the basics: what ancient coins are, how much they cost, how authenticity works, and how to choose a first coin without feeling overwhelmed.</p>
-      <span class="path-btn">Explore path</span>
+      <p class="path-value">Curious what a coin is worth? <a href="https://guide.kinzercoins.com">Try our free Ancient Coin Value Guide.</a></p>
+      <a href="/start-here" class="path-btn">Explore path</a>
     </div>
-  </a>
+  </div>
 
   <a href="/love-history" class="path">
     <div class="path-img"><img src="/assets/coins/love-history.jpeg" alt="Athenian silver tetradrachm — Owl of Athena" loading="eager" decoding="async"/></div>
@@ -521,10 +534,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     </a>
 
     <a href="https://kinzercoins.com/collections/biblical-judaean?utm_source=startancients&amp;utm_medium=module&amp;utm_campaign=ready-to-hold&amp;utm_content=biblical" target="_blank" rel="noopener" class="shop-card">
-      <div class="shop-card-img"><img src="/assets/shop/widows-mite.png" alt="Alexander Jannaeus widow's mite Judaean bronze prutah in NGC slab" loading="lazy" decoding="async"/></div>
+      <div class="shop-card-img"><img src="/assets/shop/widows-mite.png" alt="Widow's Mite bronze prutah of Alexander Jannaeus" loading="lazy" decoding="async"/></div>
       <div class="shop-card-body">
         <div class="shop-card-title">Start with the <em>Biblical world</em></div>
-        <p class="shop-card-desc">The Widow's Mite, Herod's prutot, coins of Judaea in the New Testament era — from $42.50.</p>
+        <p class="shop-card-desc">Bronze prutah of Alexander Jannaeus, the Widow's Mite of Mark 12 and Luke 21. From $42.50.</p>
         <span class="shop-card-cta">Browse Biblical coinage</span>
       </div>
     </a>
@@ -557,6 +570,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   <div class="foot-copy">&copy; 2026 <a href="https://kinzercoins.com" target="_blank" rel="noopener">Kinzer Coins</a>. All rights reserved.</div>
   <nav class="foot-links" aria-label="Footer navigation">
     <a href="/categories">All 5 Categories</a>
+    <a href="https://guide.kinzercoins.com">Value Guide</a>
     <a href="https://kinzercoins.com/collections/im-new-to-ancient-coins" target="_blank" rel="noopener">Beginner Shop</a>
     <a href="https://kinzercoins.com" target="_blank" rel="noopener">kinzercoins.com</a>
   </nav>
