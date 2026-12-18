@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-  <title>Start Ancients — A Kinzer Coins Resource</title>
-  <meta name="description" content="Own a piece of ancient history. Real coins from Rome, Greece, Judaea, Byzantium and beyond — still surprisingly affordable. A guided discovery engine for history fans, beginners, and collectors."/>
+  <title>Start Ancients: A Kinzer Coins Resource</title>
+  <meta name="description" content="Own a piece of ancient history. Real coins from Rome, Greece, Judaea, Byzantium and beyond, still surprisingly affordable. A guided discovery engine for history fans, beginners, and collectors."/>
   <link rel="canonical" href="https://startancients.com/"/>
 
   <link rel="icon" type="image/png" href="logo.png"/>
   <link rel="apple-touch-icon" href="logo.png"/>
 
-  <meta property="og:title" content="Start Ancients — A Kinzer Coins Resource"/>
-  <meta property="og:description" content="Own a piece of ancient history. Real coins from Rome, Greece, Judaea, Byzantium and beyond — still surprisingly affordable. Where are you starting?"/>
+  <meta property="og:title" content="Start Ancients: A Kinzer Coins Resource"/>
+  <meta property="og:description" content="Own a piece of ancient history. Real coins from Rome, Greece, Judaea, Byzantium and beyond, still surprisingly affordable. Where are you starting?"/>
   <meta property="og:image" content="https://startancients.com/logo.png"/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://startancients.com/"/>
   <meta property="og:site_name" content="Kinzer Coins"/>
 
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Start Ancients — A Kinzer Coins Resource"/>
-  <meta name="twitter:description" content="Own a piece of ancient history. Real coins from Rome, Greece, Judaea, Byzantium and beyond — still surprisingly affordable. Where are you starting?"/>
+  <meta name="twitter:title" content="Start Ancients: A Kinzer Coins Resource"/>
+  <meta name="twitter:description" content="Own a piece of ancient history. Real coins from Rome, Greece, Judaea, Byzantium and beyond, still surprisingly affordable. Where are you starting?"/>
   <meta name="twitter:image" content="https://startancients.com/logo.png"/>
 
   <script type="application/ld+json">
@@ -28,7 +28,7 @@
     "@graph": [
       {"@type":"Organization","@id":"https://kinzercoins.com/#organization","name":"Kinzer Coins","url":"https://kinzercoins.com/","logo":{"@type":"ImageObject","url":"https://startancients.com/logo.png"},"foundingDate":"2022","sameAs":["https://startancients.com/"]},
       {"@type":"WebSite","@id":"https://startancients.com/#website","url":"https://startancients.com/","name":"Start Ancients","description":"A guided discovery engine for ancient coin collecting, curated by Kinzer Coins.","publisher":{"@id":"https://kinzercoins.com/#organization"},"inLanguage":"en"},
-      {"@type":"WebPage","@id":"https://startancients.com/#webpage","url":"https://startancients.com/","name":"Start Ancients — A Kinzer Coins Resource","isPartOf":{"@id":"https://startancients.com/#website"},"about":{"@id":"https://kinzercoins.com/#organization"},"inLanguage":"en"}
+      {"@type":"WebPage","@id":"https://startancients.com/#webpage","url":"https://startancients.com/","name":"Start Ancients: A Kinzer Coins Resource","isPartOf":{"@id":"https://startancients.com/#website"},"about":{"@id":"https://kinzercoins.com/#organization"},"inLanguage":"en"}
     ]
   }
   </script>
@@ -262,6 +262,16 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;}
   font-size:14px;color:var(--ink3);line-height:1.6;margin-bottom:20px;
   max-width:360px;
 }
+.path-value{
+  font-size:13px;color:var(--ink2);line-height:1.5;
+  margin-top:-6px;margin-bottom:18px;max-width:360px;
+}
+.path-value a{color:var(--gold);border-bottom:1px solid rgba(201,168,76,.4);transition:border-color .2s;}
+.path-value a:hover{border-color:var(--gold);}
+.path-curious{position:relative;}
+.path-curious .path-img,.path-curious .path-body{pointer-events:none;}
+.path-curious .path-link{position:absolute;inset:0;z-index:1;pointer-events:auto;}
+.path-curious .path-body a,.path-curious .path-body .path-btn{position:relative;z-index:2;pointer-events:auto;}
 .path-btn{
   display:inline-flex;align-items:center;gap:8px;
   border:1px solid var(--line);color:var(--ink);
@@ -435,14 +445,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 
 <div class="head-bg" aria-hidden="true"></div>
 <header class="head">
-  <a href="/" class="brand" aria-label="Start Ancients — home">
+  <a href="/" class="brand" aria-label="Start Ancients, home">
     <span class="brand-name">Start Ancients</span>
     <span class="brand-sub">A Kinzer Coins Resource</span>
   </a>
   <nav class="nav" aria-label="Main navigation">
     <a href="/categories">Explore</a>
-    <a href="/history-through-coins">Learn</a>
+    <a href="/start-here">Learn</a>
     <a href="/collector">Collect</a>
+    <a href="https://guide.kinzercoins.com">Value Guide</a>
   </nav>
   <a href="https://kinzercoins.com" target="_blank" rel="noopener" class="cta-visit"><span class="cta-full">Visit Kinzer Coins</span><span class="cta-short">Visit Shop</span></a>
 </header>
@@ -452,7 +463,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   <div class="hcon">
     <h1 class="hh1" id="hero-heading">Own a Piece of<br>Ancient History</h1>
     <div class="hdiv" aria-hidden="true"></div>
-    <p class="hlead">Ancient coins from Rome, Greece, Judaea, and Byzantium — carried, spent, lost, and rediscovered — still surprisingly affordable today.</p>
+    <p class="hlead">Ancient coins from Rome, Greece, Judaea, and Byzantium, carried, spent, lost, and rediscovered, still surprisingly affordable today.</p>
     <p class="hlead"><strong>You don't need to be an expert to start.</strong> Whether you love ancient history, know something about coins, or are simply curious, Start Ancients meets you where you are.</p>
   </div>
 </section>
@@ -464,36 +475,38 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 
 <section class="paths" aria-label="Choose your path">
 
-  <a href="/start-here" class="path">
-    <div class="path-img"><img src="/assets/coins/curious.png" alt="Ancient Roman bronze — Crispus, son of Constantine" loading="eager" decoding="async"/></div>
+  <div class="path path-curious">
+    <a href="/start-here" class="path-link" aria-label="I'm curious about ancient coins"></a>
+    <div class="path-img"><img src="/assets/coins/curious.png" alt="Ancient Roman bronze: Crispus, son of Constantine" loading="eager" decoding="async"/></div>
     <div class="path-body">
       <div class="path-badge">New here? Start here</div>
       <div class="path-title">I'm curious about ancient coins</div>
       <p class="path-desc">Start with the basics: what ancient coins are, how much they cost, how authenticity works, and how to choose a first coin without feeling overwhelmed.</p>
-      <span class="path-btn">Explore path</span>
+      <p class="path-value">Curious what a coin is worth? <a href="https://guide.kinzercoins.com">Try our free Ancient Coin Value Guide.</a></p>
+      <a href="/start-here" class="path-btn">Explore path</a>
     </div>
-  </a>
+  </div>
 
   <a href="/love-history" class="path">
-    <div class="path-img"><img src="/assets/coins/love-history.jpeg" alt="Athenian silver tetradrachm — Owl of Athena" loading="eager" decoding="async"/></div>
+    <div class="path-img"><img src="/assets/coins/love-history.jpeg" alt="Athenian silver tetradrachm: Owl of Athena" loading="eager" decoding="async"/></div>
     <div class="path-body">
       <div class="path-title">I love history</div>
-      <p class="path-desc">Ancient coins are miniature historical documents. Discover how emperors, wars, religion, politics, and everyday life were recorded in metal — and how you can own a piece of that story.</p>
+      <p class="path-desc">Ancient coins are miniature historical documents. Discover how emperors, wars, religion, politics, and everyday life were recorded in metal, and how you can own a piece of that story.</p>
       <span class="path-btn">Explore path</span>
     </div>
   </a>
 
   <a href="/history-through-coins" class="path">
-    <div class="path-img"><img src="/assets/coins/know-history.jpeg" alt="Ancient Roman bronze — Marcus Aurelius as Caesar" loading="eager" decoding="async"/></div>
+    <div class="path-img"><img src="/assets/coins/know-history.jpeg" alt="Ancient Roman bronze: Marcus Aurelius as Caesar" loading="eager" decoding="async"/></div>
     <div class="path-body">
       <div class="path-title">I already know ancient history</div>
-      <p class="path-desc">Explore the coins behind the people, events, and civilizations you already know — from Rome and Greece to Judaea, Byzantium, and beyond.</p>
+      <p class="path-desc">Explore the coins behind the people, events, and civilizations you already know, from Rome and Greece to Judaea, Byzantium, and beyond.</p>
       <span class="path-btn">Explore path</span>
     </div>
   </a>
 
   <a href="/collector" class="path">
-    <div class="path-img"><img src="/assets/coins/collect.png" alt="Ancient gold coin — laureled imperial portrait" loading="eager" decoding="async"/></div>
+    <div class="path-img"><img src="/assets/coins/collect.png" alt="Ancient gold coin: laureled imperial portrait" loading="eager" decoding="async"/></div>
     <div class="path-body">
       <div class="path-title">I already collect ancient coins</div>
       <p class="path-desc">Go deeper into denominations, dynasties, attribution, collecting strategies, overlooked series, and more advanced areas of the hobby.</p>
@@ -506,7 +519,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 <section class="shop-preview" aria-labelledby="shop-preview-heading">
   <div class="shop-preview-head">
     <h2 class="shop-preview-h2" id="shop-preview-heading">Ready to <em>hold one?</em></h2>
-    <p class="shop-preview-sub">Real ancient coins from Kinzer Coins — curated by the history you already know.</p>
+    <p class="shop-preview-sub">Real ancient coins from Kinzer Coins, curated by the history you already know.</p>
   </div>
 
   <div class="shop-preview-grid">
@@ -515,16 +528,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
       <div class="shop-card-img"><img src="/assets/shop/constantine.png" alt="Constantine the Great NGC-certified Roman bronze coin" loading="lazy" decoding="async"/></div>
       <div class="shop-card-body">
         <div class="shop-card-title">Start with <em>Rome</em></div>
-        <p class="shop-card-desc">Constantine, Aurelian, Diocletian — bronze coins of the emperors from $37.50, NGC-certified.</p>
+        <p class="shop-card-desc">Constantine, Aurelian, Diocletian: bronze coins of the emperors from $37.50, NGC-certified.</p>
         <span class="shop-card-cta">Browse Roman coins</span>
       </div>
     </a>
 
     <a href="https://kinzercoins.com/collections/biblical-judaean?utm_source=startancients&amp;utm_medium=module&amp;utm_campaign=ready-to-hold&amp;utm_content=biblical" target="_blank" rel="noopener" class="shop-card">
-      <div class="shop-card-img"><img src="/assets/shop/widows-mite.png" alt="Alexander Jannaeus widow's mite Judaean bronze prutah in NGC slab" loading="lazy" decoding="async"/></div>
+      <div class="shop-card-img"><img src="/assets/shop/widows-mite.png" alt="Widow's Mite bronze prutah of Alexander Jannaeus" loading="lazy" decoding="async"/></div>
       <div class="shop-card-body">
         <div class="shop-card-title">Start with the <em>Biblical world</em></div>
-        <p class="shop-card-desc">The Widow's Mite, Herod's prutot, coins of Judaea in the New Testament era — from $42.50.</p>
+        <p class="shop-card-desc">Bronze prutah of Alexander Jannaeus, the Widow's Mite of Mark 12 and Luke 21. From $42.50.</p>
         <span class="shop-card-cta">Browse Biblical coinage</span>
       </div>
     </a>
@@ -533,7 +546,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
       <div class="shop-card-img"><img src="/assets/shop/medusa.png" alt="Amisos Greek bronze coin featuring Medusa, struck under Mithradates VI, in NGC slab" loading="lazy" decoding="async"/></div>
       <div class="shop-card-body">
         <div class="shop-card-title">Start with <em>Greece</em></div>
-        <p class="shop-card-desc">Medusa, Zeus, Philip II of Macedon — the polis bronze from before Rome absorbed the Greek world. From $85.50.</p>
+        <p class="shop-card-desc">Medusa, Zeus, Philip II of Macedon: the polis bronze from before Rome absorbed the Greek world. From $85.50.</p>
         <span class="shop-card-cta">Browse Greek coins</span>
       </div>
     </a>
@@ -557,6 +570,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   <div class="foot-copy">&copy; 2026 <a href="https://kinzercoins.com" target="_blank" rel="noopener">Kinzer Coins</a>. All rights reserved.</div>
   <nav class="foot-links" aria-label="Footer navigation">
     <a href="/categories">All 5 Categories</a>
+    <a href="https://guide.kinzercoins.com">Value Guide</a>
     <a href="https://kinzercoins.com/collections/im-new-to-ancient-coins" target="_blank" rel="noopener">Beginner Shop</a>
     <a href="https://kinzercoins.com" target="_blank" rel="noopener">kinzercoins.com</a>
   </nav>
